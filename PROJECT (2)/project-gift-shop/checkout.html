@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout · e gifts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<section class="page-hero"><h1>Checkout.</h1><p>Add your delivery details to place this demo order.</p></section><main class="container section two-col" style="padding-top:24px"><form id="checkout-form"><h2>Delivery details</h2><div class="form-grid"><div class="form-group"><label for="fn">First name</label><input id="fn" required></div><div class="form-group"><label for="ln">Last name</label><input id="ln" required></div><div class="form-group full"><label for="em">Email address</label><input id="em" type="email" required></div><div class="form-group full"><label for="ad">Street address</label><input id="ad" required></div><div class="form-group"><label for="ci">City</label><input id="ci" required></div><div class="form-group"><label for="pc">Postal code</label><input id="pc" required></div><div class="form-group full"><label for="gm">Gift message (optional)</label><textarea id="gm" rows="4" placeholder="Write a note for the recipient"></textarea></div><div class="form-group full"><label for="pm">Payment method</label><select id="pm"><option>Cash on delivery (demo)</option><option>Bank transfer (demo)</option></select></div></div><button type="submit">Place demo order</button></form><aside class="cart-summary"><h2>Your order</h2><p>Free delivery on orders over Rs 12,000.</p><p style="color:var(--muted);margin:0">Payment is not connected in this demo.</p></aside></main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

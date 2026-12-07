@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop all gifts · e gifts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<section class="page-hero"><h1>Shop all gifts.</h1><p>Thoughtful gifts for every person and occasion. Filter by category, search by name, or just browse.</p></section><main class="container section" style="padding-top:24px"><div class="chips" id="category-chips" aria-label="Choose a category"></div><div class="toolbar shop-toolbar"><div><strong id="result-count">Showing all gifts</strong><div id="active-filters" class="active-filters">Showing all categories</div></div><div class="filters"><input id="product-search" type="search" placeholder="Search gifts" aria-label="Search gifts"><select id="sort-filter" aria-label="Sort gifts"><option value="">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="name">Name: A to Z</option></select></div></div><div class="shop-layout"><aside class="shop-sidebar"><div class="sidebar-heading"><h3>Category</h3><button type="button" id="clear-filters" class="clear-filter">Clear all</button></div><div id="category-checklist" class="category-checklist"></div><div class="sidebar-divider"></div><h3 style="margin-bottom:8px">Shop for</h3><label class="check-option"><input type="checkbox" data-audience value="Girls Gifts"><span>Girls</span></label><label class="check-option"><input type="checkbox" data-audience value="Boys Gifts"><span>Boys</span></label></aside><section class="shop-results"><div class="products" id="shop-products"></div></section></div></main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
